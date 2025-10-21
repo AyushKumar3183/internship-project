@@ -1,0 +1,53 @@
+.card{
+    height: 700px;
+    width: 500px;
+    border: 2px solid black;
+    box-shadow: 10px 10px 30px rgb(113, 113, 111) ;
+    margin-left: 200px;
+    margin-top: 200px;
+    text-align: center;
+}
+.like-card{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+h1{
+    text-align: center;
+    font-size: 35px;
+    color: brown;
+}
+.add{
+    width: 100px;
+    border-radius:10px ;
+    background-color: #cf0b0b;
+    color: whitesmoke;
+
+}
+.like{
+    width: 50px;
+    border-radius:10px ;
+    background-color: #86c110;
+}
+.dislike{
+    width: 50px;
+    border-radius:10px ;
+    background-color: #c15110; 
+}
+ img {
+    width: 100px;
+    height: 100px;
+    border: 2px solid black;
+    object-fit: cover;
+    border-radius: 100%;
+  }
+  textarea{
+    border-radius:10px ;
+  }
+  p{
+    background-color: #24c29d;
+    color: whitesmoke;
+    border-radius: 20px;
+  }
+  

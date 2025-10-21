@@ -1,0 +1,122 @@
+body{
+  background-color: rgb(119, 120, 115);
+}
+#body1{
+  background-color: rgb(32, 27, 31);
+  height: 100vh;
+  width: 100vw;
+}
+.container{
+  display:inline-block;
+  height: 480px;
+  width: 28%;
+  /* opacity: 0.5; */
+  border: 2px solid black;
+  vertical-align:top;
+  padding: 20px;
+  margin-left: 25px;
+ background-color: bisque;
+ /* filter: blur(5px); */
+ position: absolute;
+  
+}
+
+.container :hover{
+ /* position: relative; */
+ z-index: 8;
+  
+}
+table{
+  width: 100%;
+  height: 80%;
+  text-align: center;
+  font-size: x-large;
+  border-collapse: collapse;
+}
+label, input ,select,textarea{
+  width: 100%;
+  height: 30px;
+  font-size: x-large;
+  
+}
+.list{
+  width: 100%;
+  font-size: x-large;
+}
+
+
+.outer_div{
+  position: relative;
+}
+h2{
+  text-align: center;
+  text-decoration-line: underline;
+}
+#show{
+  display:inline-block;
+   width: 40%;
+   height: 50px;
+   background-color: aqua;
+   border-radius: 25px;
+   margin-left: 30%;
+   margin-top: 20%;
+   border-radius: 10px;
+   outline: none;
+  
+}
+#show input{
+   border-radius: 10px;
+   height: 50px;
+   background-color: rgb(17, 143, 143);
+   color: white;
+}
+ #show input:hover{
+  color: red;
+}
+#show input:active{
+  background-color: brown;
+}
+th,td{
+  border: 3px solid black;
+  background-color: rgb(204, 18, 18);
+  color: rgb(229, 207, 207);
+
+}
+input,option,textarea,select{
+  background-color: rgb(205, 223, 208);
+}
+
+select{
+  height: 37px;
+  width: 100%;
+}
+#show1 {
+  border-radius: 10px;
+  height: 40px;
+}
+textarea{
+  height: 60px;
+}
+input,select,textarea{
+  border-radius: 10px;
+}
+dd{
+  color: rgb(54, 70, 8);
+}
+#show1:hover{
+  color: rgb(226, 43, 144);
+}
+option{
+  height: 20px;
+}
+
+button:active +.outer_div{
+  display: block;
+}
+.container:hover{
+  opacity: 1;
+  background-color: rgb(139, 180, 200);
+  filter: none;
+  /* height: 500px; */
+  }
+

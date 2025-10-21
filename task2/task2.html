@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Manager</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      background: #f1f3f6;
+      padding: 40px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #333;
+    }
+
+    .book-card {
+      background: white;
+      padding: 15px;
+      margin: 10px auto;
+      width: 300px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+
+    .book-card h3 {
+      margin: 0;
+      color: #2c3e50;
+    }
+
+    .book-card p {
+      margin: 5px 0;
+      color: #555;
+    }
+
+    input, button {
+      margin: 5px;
+      padding: 8px;
+    }
+
+    .book-list {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .form-container {
+      margin: 20px 0;
+    }
+
+    .delete-btn {
+      background: #e74c3c;
+      color: white;
+      border: none;
+      padding: 6px 10px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>📚 Book Manager</h1>
+
+  <div class="form-container">
+    <input type="text" id="title" placeholder="Title" >
+    <input type="text" id="author" placeholder="Author">
+    <input type="text" id="genre" placeholder="Genre">
+    <button>Add Book</button>
+  </div>
+
+  <div class="book-list" id="bookList">
+    
+  </div>
+
+  <script src="task2.js"></script>
+
+</body>
+</html>

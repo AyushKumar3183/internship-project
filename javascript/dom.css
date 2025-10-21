@@ -1,0 +1,30 @@
+.container{
+    /* height: 100vh; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;    
+}
+.container .btn1{
+    background: red;
+    color: whitesmoke;
+    font-size: 30px;
+    border-radius: 10px;
+}
+.container .btn2{
+    background: rgb(30, 48, 4);
+    color: whitesmoke;
+    font-size: 30px;
+    border-radius: 10px;
+
+}
+.container .btn3{
+    background:orange;
+    color: whitesmoke;
+    font-size: 30px;
+    border-radius: 10px;
+}
+.section1,.section2,.section3{
+    display: none;
+    height: 500px;
+    border: 2px solid black;
+}

@@ -1,0 +1,90 @@
+
+header{
+    height: 70px;
+    width: 100vw;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    background-color:#FE9900;
+    color: whitesmoke;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.container div{
+    height: 50px;
+    width: 300px;
+    border: 2px solid black;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: #FE9900;
+}
+.container2{
+    height: 69vh;
+    display: flex;
+    /* justify-content: center; */
+    gap: 10px;
+    margin-bottom: 10px;
+}
+.container2 .div6,.div7{
+    /* height: 69vh; */
+    width: 350px;
+   border: 2px solid black;
+}
+.container2 .div8{
+ /* height: 69vh; */
+ width: 800px;
+ border: 2px solid black;
+}
+footer{
+    height: 50px;
+    width: 100vw;
+    border: 2px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+    background-color:#FE9900;
+    color: whitesmoke;  
+}
+.div6 div{
+    height: 200px;
+    width: 100%;
+    border: 2px solid black;
+    background-image: url("../image/grid12.jpg");
+    background-size: 100% 100%;
+}
+.div7 div{
+    height: 300px;
+    width: 100%;
+    border: 2px solid black;
+    background-image: url("../image/grid11.jpg");
+    background-size: 100% 100%;
+}
+.div8 div{
+    height: 650px;
+    width: 100%;
+    border: 2px solid black;
+    background-image: url("../image/grid2.jpg");
+    background-size: 100% 100%;
+}
+
+.div6, .div7,.div8{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+button{
+    height: 60px;
+}
+
+

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Instagram Profile Card</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fafafa;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px;
+    }
+
+    .btn-container {
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 5px;
+      border: none;
+      background-color: #3897f0;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .profile-card {
+      width: 300px;
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+     
+    }
+
+    .profile-card img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    .username {
+      font-weight: bold;
+      color: #333;
+    }
+
+    .fullname {
+      color: #666;
+      margin-bottom: 10px;
+    }
+
+    .stats {
+      display: flex;
+      justify-content: space-around;
+      margin-bottom: 10px;
+    }
+
+    .bio {
+      color: #444;
+      font-size: 14px;
+
+    }
+    #photo{
+        display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="btn-container">
+    <button class="btn" data-id="1">Priya</button>
+    <button class="btn" data-id="2">Aman</button>
+    <button class="btn" data-id="3" >Sana</button>
+  </div>
+
+  <div id="card" class="profile-card">
+    <img id="photo" src="" alt="Profile Picture">
+    <div class="username" id="username"></div>
+    <div class="fullname" id="fullname"></div>
+    <div class="stats">
+      <div><strong id="posts"></strong><br>Posts</div>
+      <div><strong id="followers"></strong><br>Followers</div>
+      <div><strong id="following"></strong><br>Following</div>
+    </div>
+    <div class="bio" id="bio"></div>
+  </div>
+
+ 
+<script src="task.js"></script>
+</body>
+</html>

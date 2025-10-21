@@ -1,0 +1,17 @@
+.container1{
+    display: grid;
+    grid-template-columns: repeat(5,100px);
+    grid-template-rows: 50px;
+    border: 2px solid black;
+    width: 35vw;
+}
+.container1 div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box1{
+    background-color:red;
+    color: white;
+}
+
